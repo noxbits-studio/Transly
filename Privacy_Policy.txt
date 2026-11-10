@@ -1,0 +1,181 @@
+KEBIJAKAN PRIVASI
+
+TRANSLY
+
+Terakhir diperbarui: 10 November 2026
+
+Transly menghargai dan berkomitmen untuk melindungi privasi setiap pengguna. Kebijakan Privasi ini menjelaskan bagaimana Transly mengumpulkan, menggunakan, menyimpan, dan melindungi informasi ketika Anda menggunakan aplikasi Transly.
+
+Dengan menggunakan Transly, Anda dianggap telah membaca dan memahami kebijakan privasi ini.
+
+---
+
+1. Tentang Transly
+
+Transly adalah aplikasi penerjemah yang dirancang untuk membantu pengguna menerjemahkan teks antarbahasa dengan dukungan teknologi kecerdasan buatan (AI).
+
+Transly menyediakan berbagai fitur, termasuk:
+
+- Penerjemahan teks antarbahasa.
+- Analisis konteks dan gaya bahasa.
+- Analisis tata bahasa dan penggunaan tenses apabila tersedia.
+- Riwayat terjemahan.
+- Glossary atau kosakata pribadi.
+- Fitur suara dan text-to-speech.
+- Integrasi dengan layanan AI pihak ketiga.
+
+---
+
+2. Informasi yang Kami Kelola
+
+Transly dapat mengelola beberapa jenis informasi sesuai dengan fitur yang digunakan.
+
+A. Teks yang Diterjemahkan
+
+Ketika Anda menggunakan fitur penerjemahan, teks yang dimasukkan akan diproses untuk menghasilkan terjemahan.
+
+Teks tersebut dapat dikirimkan ke layanan API pihak ketiga yang digunakan untuk menjalankan fitur penerjemahan.
+
+B. API Key
+
+Transly memungkinkan pengguna menggunakan API Key pribadi untuk mengakses layanan AI tertentu.
+
+API Key merupakan informasi autentikasi yang digunakan untuk menghubungkan aplikasi dengan penyedia layanan terkait.
+
+Pengguna bertanggung jawab atas API Key yang dimasukkan dan penggunaan layanan berdasarkan akun masing-masing penyedia.
+
+C. Riwayat Terjemahan
+
+Transly menyediakan fitur riwayat terjemahan yang dapat diaktifkan oleh pengguna.
+
+Jika fitur riwayat dinonaktifkan, Transly tidak akan menyimpan riwayat terjemahan melalui fitur tersebut.
+
+Riwayat yang disimpan secara lokal dapat dikelola atau dihapus oleh pengguna melalui aplikasi.
+
+D. Glossary
+
+Pengguna dapat menyimpan kosakata, istilah, atau preferensi terjemahan pribadi melalui fitur Glossary.
+
+Informasi tersebut digunakan untuk membantu menghasilkan terjemahan yang lebih sesuai dengan preferensi pengguna.
+
+E. Data Suara
+
+Jika pengguna menggunakan fitur mikrofon, input suara dapat diproses untuk mengenali ucapan dan mengubahnya menjadi teks.
+
+Fitur text-to-speech juga dapat memproses teks untuk menghasilkan keluaran suara.
+
+Pemrosesan dapat dilakukan melalui layanan perangkat atau penyedia layanan pihak ketiga, bergantung pada implementasi fitur yang digunakan.
+
+---
+
+3. Bagaimana Informasi Digunakan
+
+Informasi yang diproses oleh Transly digunakan untuk:
+
+1. Menyediakan layanan penerjemahan.
+2. Menghasilkan terjemahan berdasarkan konteks dan gaya bahasa.
+3. Mendukung analisis tata bahasa apabila tersedia.
+4. Menyimpan preferensi dan data pribadi yang dikelola melalui fitur aplikasi.
+5. Menjalankan fitur suara dan text-to-speech.
+6. Menjaga stabilitas, keamanan, dan fungsionalitas aplikasi.
+
+Transly tidak menggunakan informasi pribadi pengguna untuk tujuan yang tidak berkaitan dengan penyediaan layanan tanpa dasar atau persetujuan yang sesuai.
+
+---
+
+4. Layanan Pihak Ketiga
+
+Beberapa fitur Transly bergantung pada layanan pihak ketiga, termasuk penyedia API kecerdasan buatan dan layanan pemrosesan suara.
+
+Ketika Anda menggunakan fitur yang membutuhkan layanan tersebut, informasi yang diperlukan dapat dikirimkan kepada penyedia layanan terkait.
+
+Setiap penyedia layanan memiliki kebijakan privasi dan ketentuan penggunaan masing-masing.
+
+Transly tidak memiliki kendali penuh atas bagaimana penyedia layanan pihak ketiga mengelola informasi setelah informasi tersebut diterima oleh mereka.
+
+Kami menyarankan pengguna untuk membaca kebijakan privasi dari penyedia layanan yang digunakan.
+
+---
+
+5. Penyimpanan dan Pengelolaan Data
+
+Transly mengutamakan pengelolaan data secara lokal pada perangkat pengguna untuk fitur yang mendukung penyimpanan lokal.
+
+Data seperti preferensi aplikasi, riwayat terjemahan, dan Glossary dapat disimpan secara lokal sesuai dengan pengaturan dan penggunaan fitur.
+
+Pengguna memiliki kendali atas data yang disediakan melalui fitur pengelolaan data di dalam aplikasi.
+
+Menghapus aplikasi dapat mengakibatkan hilangnya data yang hanya tersimpan secara lokal dan belum dicadangkan.
+
+---
+
+6. Keamanan Informasi
+
+Transly berupaya menerapkan langkah-langkah teknis yang wajar untuk melindungi informasi pengguna dari akses, perubahan, pengungkapan, atau penggunaan yang tidak sah.
+
+Namun, tidak ada metode penyimpanan maupun transmisi data elektronik yang dapat menjamin keamanan secara mutlak.
+
+Oleh karena itu, pengguna juga bertanggung jawab untuk menjaga keamanan perangkat dan API Key pribadi masing-masing.
+
+---
+
+7. Izin Aplikasi
+
+Transly dapat meminta izin akses perangkat sesuai dengan fitur yang digunakan, seperti:
+
+- Mikrofon: Untuk mendukung fitur input suara.
+- Internet: Untuk mengakses layanan penerjemahan dan API pihak ketiga.
+- Notifikasi: Jika diperlukan untuk memberikan pemberitahuan dari aplikasi.
+
+Izin tersebut hanya digunakan untuk mendukung fungsi terkait.
+
+Pengguna dapat mengatur atau mencabut izin melalui pengaturan perangkat. Namun, beberapa fitur mungkin tidak dapat digunakan apabila izin yang diperlukan dinonaktifkan.
+
+---
+
+8. Privasi Anak
+
+Transly tidak secara khusus ditujukan kepada anak-anak yang belum memenuhi batas usia yang ditetapkan oleh hukum yang berlaku.
+
+Kami tidak secara sengaja mengumpulkan informasi pribadi anak-anak untuk tujuan yang tidak sesuai.
+
+Jika Anda mengetahui bahwa seorang anak telah memberikan informasi pribadi tanpa persetujuan yang diperlukan, silakan hubungi kami agar informasi tersebut dapat ditinjau dan ditangani sebagaimana mestinya.
+
+---
+
+9. Hak Pengguna
+
+Pengguna memiliki hak untuk:
+
+- Mengetahui bagaimana informasi mereka digunakan.
+- Mengelola dan menghapus data yang tersimpan secara lokal melalui fitur yang tersedia.
+- Mengaktifkan atau menonaktifkan fitur penyimpanan riwayat.
+- Menghapus atau mengganti API Key pribadi.
+- Menolak izin perangkat yang tidak ingin diberikan.
+- Mengajukan pertanyaan atau permintaan terkait privasi dan pengelolaan informasi.
+
+Hak pengguna dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.
+
+---
+
+10. Perubahan Kebijakan Privasi
+
+Transly dapat memperbarui Kebijakan Privasi ini apabila terdapat perubahan pada fitur, teknologi, layanan pihak ketiga, atau ketentuan hukum yang berlaku.
+
+Setiap perubahan akan ditampilkan melalui aplikasi atau saluran informasi resmi Transly.
+
+Pengguna disarankan untuk meninjau halaman ini secara berkala agar mengetahui perubahan yang mungkin terjadi.
+
+---
+
+11. Hubungi Kami
+
+Jika Anda memiliki pertanyaan, masukan, atau permintaan terkait Kebijakan Privasi dan pengelolaan data, silakan hubungi kami melalui:
+
+Nama Aplikasi: Transly
+
+Email: Noxbits.studio@gmail.com
+
+---
+
+Dengan menggunakan Transly, Anda menyatakan telah membaca dan memahami Kebijakan Privasi ini.
