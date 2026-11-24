@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "providers": [
+    {
+      "id": "groq",
+      "displayName": "Groq",
+      "baseUrl": "https://api.groq.com/openai/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Free"
+    },
+    {
+      "id": "gemini",
+      "displayName": "Gemini",
+      "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Free"
+    },
+    {
+      "id": "gemini2",
+      "displayName": "Gemini 2",
+      "baseUrl": "https://generativelanguage.googleapis.com/v1beta",
+      "apiFormat": "Gemini",
+      "authType": "QueryParam",
+      "tier": "Free"
+    },
+    {
+      "id": "github",
+      "displayName": "GitHub Models",
+      "baseUrl": "https://models.github.ai/inference/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Free"
+    },
+    {
+      "id": "cerebras",
+      "displayName": "Cerebras",
+      "baseUrl": "https://api.cerebras.ai/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Free"
+    },
+    {
+      "id": "sambanova",
+      "displayName": "SambaNova",
+      "baseUrl": "https://api.sambanova.ai/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Free"
+    },
+    {
+      "id": "mistral",
+      "displayName": "Mistral AI",
+      "baseUrl": "https://api.mistral.ai/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Free"
+    },
+    {
+      "id": "openrouter",
+      "displayName": "OpenRouter",
+      "baseUrl": "https://openrouter.ai/api/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Credit"
+    },
+    {
+      "id": "huggingface",
+      "displayName": "Hugging Face Router",
+      "baseUrl": "https://router.huggingface.co/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Credit"
+    },
+    {
+      "id": "nvidia",
+      "displayName": "NVIDIA NIM",
+      "baseUrl": "https://integrate.api.nvidia.com/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Credit"
+    },
+    {
+      "id": "together",
+      "displayName": "Together AI",
+      "baseUrl": "https://api.together.xyz/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Free"
+    },
+    {
+      "id": "cohere",
+      "displayName": "Cohere",
+      "baseUrl": "https://api.cohere.ai/compatibility/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Free"
+    },
+    {
+      "id": "zai",
+      "displayName": "Z.ai (GLM)",
+      "baseUrl": "https://api.z.ai/api/paas/v4/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Free"
+    },
+    {
+      "id": "siliconflow",
+      "displayName": "SiliconFlow",
+      "baseUrl": "https://api.siliconflow.com/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Free"
+    },
+    {
+      "id": "deepseek",
+      "displayName": "DeepSeek",
+      "baseUrl": "https://api.deepseek.com/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Paid"
+    },
+    {
+      "id": "openai",
+      "displayName": "OpenAI",
+      "baseUrl": "https://api.openai.com/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Paid"
+    },
+    {
+      "id": "anthropic",
+      "displayName": "Anthropic (Claude)",
+      "baseUrl": "https://api.anthropic.com/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Paid"
+    },
+    {
+      "id": "xai",
+      "displayName": "xAI (Grok)",
+      "baseUrl": "https://api.x.ai/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Paid"
+    },
+    {
+      "id": "perplexity",
+      "displayName": "Perplexity",
+      "baseUrl": "https://api.perplexity.ai/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Paid"
+    },
+    {
+      "id": "fireworks",
+      "displayName": "Fireworks AI",
+      "baseUrl": "https://api.fireworks.ai/inference/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Credit"
+    },
+    {
+      "id": "hyperbolic",
+      "displayName": "Hyperbolic",
+      "baseUrl": "https://api.hyperbolic.xyz/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Credit"
+    },
+    {
+      "id": "novita",
+      "displayName": "Novita AI",
+      "baseUrl": "https://api.novita.ai/openai/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Credit"
+    },
+    {
+      "id": "deepinfra",
+      "displayName": "DeepInfra",
+      "baseUrl": "https://api.deepinfra.com/v1/openai/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Credit"
+    },
+    {
+      "id": "dashscope",
+      "displayName": "Alibaba Qwen (DashScope)",
+      "baseUrl": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Credit"
+    },
+    {
+      "id": "moonshot",
+      "displayName": "Moonshot (Kimi)",
+      "baseUrl": "https://api.moonshot.ai/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Paid"
+    },
+    {
+      "id": "venice",
+      "displayName": "Venice AI",
+      "baseUrl": "https://api.venice.ai/api/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Paid"
+    },
+    {
+      "id": "chutes",
+      "displayName": "Chutes",
+      "baseUrl": "https://llm.chutes.ai/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Credit"
+    },
+    {
+      "id": "keyless_ai",
+      "displayName": "KeylessAI (Tanpa Key)",
+      "baseUrl": "https://keylessai.thryx.workers.dev/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "None",
+      "tier": "Free"
+    },
+    {
+      "id": "llm7",
+      "displayName": "LLM7 (Tanpa Key)",
+      "baseUrl": "https://api.llm7.io/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "None",
+      "tier": "Free"
+    },
+    {
+      "id": "pollinations",
+      "displayName": "Pollinations (Tanpa Key)",
+      "baseUrl": "https://text.pollinations.ai/openai/",
+      "apiFormat": "OpenAi",
+      "authType": "None",
+      "tier": "Free"
+    },
+    {
+      "id": "ovhcloud",
+      "displayName": "OVHcloud AI Endpoints (Tanpa Key)",
+      "baseUrl": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "None",
+      "tier": "Free"
+    },
+    {
+      "id": "kilo",
+      "displayName": "Kilo Gateway (Tanpa Key)",
+      "baseUrl": "https://api.kilo.ai/api/gateway/",
+      "apiFormat": "OpenAi",
+      "authType": "None",
+      "tier": "Free"
+    },
+    {
+      "id": "ollama_cloud",
+      "displayName": "Ollama Cloud",
+      "baseUrl": "https://ollama.com/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Free"
+    },
+    {
+      "id": "requesty",
+      "displayName": "Requesty",
+      "baseUrl": "https://router.requesty.ai/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Free"
+    },
+    {
+      "id": "aionlabs",
+      "displayName": "Aion Labs",
+      "baseUrl": "https://api.aionlabs.ai/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Free"
+    },
+    {
+      "id": "modelscope",
+      "displayName": "ModelScope",
+      "baseUrl": "https://api-inference.modelscope.cn/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Free"
+    },
+    {
+      "id": "bigmodel",
+      "displayName": "Zhipu BigModel (GLM)",
+      "baseUrl": "https://open.bigmodel.cn/api/paas/v4/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Free"
+    },
+    {
+      "id": "clarifai",
+      "displayName": "Clarifai",
+      "baseUrl": "https://api.clarifai.com/v2/ext/openai/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Free"
+    },
+    {
+      "id": "vercel",
+      "displayName": "Vercel AI Gateway",
+      "baseUrl": "https://ai-gateway.vercel.sh/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Credit"
+    },
+    {
+      "id": "scaleway",
+      "displayName": "Scaleway Generative APIs",
+      "baseUrl": "https://api.scaleway.ai/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Trial"
+    },
+    {
+      "id": "ai21",
+      "displayName": "AI21 Labs",
+      "baseUrl": "https://api.ai21.com/studio/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Trial"
+    },
+    {
+      "id": "upstage",
+      "displayName": "Upstage Solar",
+      "baseUrl": "https://api.upstage.ai/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Trial"
+    },
+    {
+      "id": "baseten",
+      "displayName": "Baseten",
+      "baseUrl": "https://inference.baseten.co/v1/",
+      "apiFormat": "OpenAi",
+      "authType": "Bearer",
+      "tier": "Trial"
+    }
+  ]
+}
