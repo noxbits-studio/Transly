@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "providers": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "format": "OPENAI",
+      "baseUrl": "https://api.openai.com/v1",
+      "model": "gpt-4o-mini-tts",
+      "voice": "alloy",
+      "voices": ["alloy", "echo", "fable", "onyx", "nova", "shimmer"]
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "format": "ELEVENLABS",
+      "baseUrl": "https://api.elevenlabs.io",
+      "model": "eleven_multilingual_v2",
+      "voice": "",
+      "voices": []
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini TTS",
+      "format": "GEMINI",
+      "baseUrl": "https://generativelanguage.googleapis.com/v1beta",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Kore",
+      "voices": ["Kore", "Puck", "Zephyr", "Charon", "Aoede", "Leda"]
+    },
+    {
+      "id": "deepgram",
+      "name": "Deepgram",
+      "format": "DEEPGRAM",
+      "baseUrl": "https://api.deepgram.com",
+      "model": "aura-2-thalia-en",
+      "voice": "",
+      "voices": [],
+      "modelsPath": "/v1/models"
+    },
+    {
+      "id": "unifiedtts",
+      "name": "UnifiedTTS",
+      "format": "UNIFIED",
+      "baseUrl": "https://unifiedtts.com",
+      "model": "edge-tts",
+      "voice": "id-ID-GadisNeural",
+      "voices": ["id-ID-GadisNeural", "id-ID-ArdiNeural", "en-US-JennyNeural", "ja-JP-NanamiNeural"],
+      "modelsPath": "/api/v1/common/models",
+      "voicesPath": "/api/v1/common/voices?model={model}"
+    }
+  ]
+}
